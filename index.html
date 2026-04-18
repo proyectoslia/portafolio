@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Héctor Bautista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navegacion">
+            <a href="">HECTOR</a>
+            <ul class="menu">
+                <li><a href="#perfil">👨‍💻 Perfil</a></li>
+                <li><a href="#experiencia">💼 Experiencia</a></li>
+                <li><a href="#estudios">🏫 Estudios</a></li>
+                <li><a href="#contacto">☎️ Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <aside>
+            <img class="foto-perfil" src="profile.png" alt="foto de perfil">
+            <div>
+                <h2>Héctor René Bautista Odilón</h2>
+                <h3>Ing.En Sistemas Computacionales</h3>
+            </div>
+            <div>
+                <ul class="informacion">
+                    <li><a href="https://wa.me/4891083352" target="_blank">📱 4891083352</a></li>
+                    <li><a href="mailto:hector.bautista@uicslp.edu.mx">📧 hector.bautista@uicslp.edu.mx</a></li>
+                    <li>
+                        <p>📍 Tanlajás, San Luis Potosí, S.L.P.</p>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+        <div class="contenido">
+            <article id="perfil">
+                <h1>Perfil</h1>
+                <p>Docente de la UICSLP</p>
+            </article>
+            <article id="experiencia">
+                <h1>Experiencia</h1>
+                <p>Docente de la UICSLP</p>
+            </article>
+            <article id="estudios">
+                <h1>Estudios</h1>
+                <ul>
+                    <li>Licenciatura en Ingeniería en Sistemas Computacionales</li>
+                    <li>Maestría en Ingeniería en Sistemas Computacionales</li>
+                </ul>
+
+            </article>
+            <article id="contacto">
+                <h1>Contacto</h1>
+                <form action="#">
+                    <div class="campos">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="campos">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div>
+                        <label for="mensaje">Mensaje:</label>
+                        <br>
+                        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                    </div>
+
+                    <button type="submit">Enviar</button>
+                </form>
+            </article>
+        </div>
+    </main>
+</body>
+
+</html>
